@@ -15,6 +15,28 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    title: 'Atlantic Group',
+    tagline: "Site corporate d'un groupe panafricain · Banque, assurance, industrie",
+    image: '/img/atlantic-group.webp',
+    context:
+      "Atlantic Group, groupe panafricain fondé en 1978 et basé à Abidjan, réunit 34 filiales réparties en 4 holdings, de la banque à l'industrie, dans 15 pays. Après la plateforme du forum FOAPI, le groupe nous a confié la refonte complète de son site corporate : une deuxième collaboration.",
+    challenge:
+      "L'ancien site était peu organisé, n'était plus à jour et ne présentait pas correctement les activités, les axes stratégiques ni l'expérience du groupe. Il fallait présenter un ensemble très diversifié (holdings, fondation, démarche ESG) à des publics très différents (partenaires, investisseurs, candidats, presse) sans qu'aucun ne s'y perde.",
+    solution: [
+      'Une architecture organisée par holding : AFG, CFI Industry & Services, CFI Insurance, APMT',
+      'Un espace institutionnel : histoire, missions et valeurs, fondateur, équipe dirigeante',
+      'Une rubrique Responsabilité : stratégie ESG et rapports',
+      "L'espace de la Fondation Atlantic Group et de ses activités",
+      'Une salle de presse : communiqués, galerie et médias, publications',
+      'Une carte de la présence du groupe dans 15 pays',
+      'Les rubriques Carrières, recherche et contact, et une gestion des cookies par catégorie',
+    ],
+    result:
+      "Un site corporate clair et à jour, à la hauteur d'un groupe présent dans 15 pays, qui réunit holdings, fondation et démarche ESG en un seul point d'entrée.",
+    siteLabel: 'atlantic-group.net',
+    siteUrl: 'https://atlantic-group.net',
+  },
+  {
     title: 'FOAPI',
     tagline: 'Plateforme événementielle institutionnelle · Philanthropie internationale',
     image: '/img/FOAPI.webp',
