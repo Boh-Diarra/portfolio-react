@@ -15,6 +15,27 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
+    title: 'Atlantic Group',
+    tagline: "Site corporate d'un groupe panafricain · Banque, assurance, industrie",
+    image: '/img/atlantic-group.webp',
+    context:
+      'Atlantic Group, groupe panafricain fondé en 1978, réunit 34 filiales et 4 holdings (banque, assurance, industrie, métaux précieux) dans 15 pays. Après la plateforme du forum FOAPI, le groupe nous a confié la refonte de son site corporate, une deuxième collaboration.',
+    challenge:
+      'Le site ne reflétait plus la stature du groupe. Ses contenus étaient datés, ses holdings et ses axes stratégiques mal présentés, et sa navigation ne permettait pas de comprendre en quelques clics ce que fait le groupe, ni où. Pour un partenaire, un investisseur ou un candidat, la première impression en ligne ne correspondait pas à un groupe de 48 ans présent dans 15 pays.',
+    solution: [
+      'Une entrée par holding (AFG, CFI Industry & Services, CFI Insurance, APMT) : chaque métier du groupe se comprend en un clic',
+      'Un récit institutionnel complet (histoire, valeurs, fondateur, équipe dirigeante) qui installe la crédibilité dès la première visite',
+      "La stratégie ESG, les rapports et la Fondation réunis : l'engagement du groupe devient visible et vérifiable",
+      "Une carte des 15 pays qui rend l'envergure panafricaine lisible d'un coup d'œil",
+      "Une salle de presse (communiqués, médias, publications) pour publier l'actualité du groupe au fil de l'eau",
+      'Des accès directs pour chaque public : Carrières, recherche et contact, avec un consentement aux cookies géré par catégorie',
+    ],
+    result:
+      "Un site à jour et structuré par métier, qui présente en un seul point d'entrée les activités du groupe, son engagement et sa présence dans 15 pays. Atlantic Group dispose désormais d'une vitrine cohérente avec son image auprès de ses partenaires, de ses investisseurs et de ses futurs talents.",
+    siteLabel: 'atlantic-group.net',
+    siteUrl: 'https://atlantic-group.net',
+  },
+  {
     title: 'FOAPI',
     tagline: 'Plateforme événementielle institutionnelle · Philanthropie internationale',
     image: '/img/FOAPI.webp',
