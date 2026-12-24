@@ -19,7 +19,7 @@ export const caseStudies: CaseStudy[] = [
     tagline: "Site corporate d'un groupe panafricain · Banque, assurance, industrie",
     image: '/img/atlantic-group.webp',
     context:
-      'Atlantic Group, groupe panafricain fondé en 1978, réunit 34 filiales et 4 holdings (banque, assurance, industrie, métaux précieux) dans 15 pays. Après la plateforme du forum FOAPI, le groupe a confié nous a confié la refonte de son site corporate, une deuxième collaboration.',
+      'Atlantic Group, groupe panafricain fondé en 1978, réunit 34 filiales et 4 holdings (banque, assurance, industrie, métaux précieux) dans 15 pays. Après la plateforme du forum FOAPI, le groupe nous a confié la refonte de son site corporate, une deuxième collaboration.',
     challenge:
       'Le site ne reflétait plus la stature du groupe. Ses contenus étaient datés, ses holdings et ses axes stratégiques mal présentés, et sa navigation ne permettait pas de comprendre en quelques clics ce que fait le groupe, ni où. Pour un partenaire, un investisseur ou un candidat, la première impression en ligne ne correspondait pas à un groupe de 48 ans présent dans 15 pays.',
     solution: [
